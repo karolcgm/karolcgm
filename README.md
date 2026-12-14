@@ -1,29 +1,22 @@
-# Cześć, jestem Piotr 👋
+# Hi, I'm Piotr 👋
 
-**Anomaly Labs** — oprogramowanie dla ludzi: **proste, sprawne, szybkie.**
+**Anomaly Labs**: software for people. **Simple, capable, fast.**
 
-## Projekty
+## Projects
 
 ### 🩸 [Glumonitor](https://github.com/karolcgm/glumonitor)
-Nieoficjalny zestaw do podglądu cukru i alarmów: mały, zawsze widoczny licznik dla Windows (liczba, trend, alarmy, historia i statystyki), aplikacja na Androida i tarcze na Wear OS. Dane z Medtronic CareLink (Care Partner).
-**[⬇ Pobierz](https://github.com/karolcgm/glumonitor/releases/latest)** · [Kod i opis](https://github.com/karolcgm/glumonitor)
+An unofficial suite for watching glucose and getting alarms: a small always-visible meter for Windows (number, trend, alarms, history, statistics), an Android app and Wear OS watch faces. Data comes from Medtronic CareLink (Care Partner).
+**[⬇ Download](https://github.com/karolcgm/glumonitor/releases/latest)** · [Code and description](https://github.com/karolcgm/glumonitor)
 
-### Wkrótce
-- 📱 Glumonitor na Androida (widżet, alarmy), wersja testowa
-- ⌚ Tarcze i komponent na Wear OS, wersja testowa
-- 🎨 Kreator tarcz do zegarka (w budowie)
+## All my apps
 
-## Wszystkie aplikacje Anomaly Labs
-
-| Aplikacja | Platforma | Gdzie |
+| App | Platform | Where |
 |---|---|---|
-| **Glumonitor** — licznik cukru i alarmy | Windows | [Pobierz](https://github.com/karolcgm/glumonitor/releases/latest) · [Kod](https://github.com/karolcgm/glumonitor/tree/main/desktop) |
-| **Glumonitor** — aplikacja z widżetem i alarmami (wersja testowa) | Android 11+ | [Kod](https://github.com/karolcgm/glumonitor/tree/main/mobile) · instalacja kreatorem z Windows |
-| **Glumonitor** — aplikacja i tarcze (wersja testowa) | Wear OS 3+ | [Kod](https://github.com/karolcgm/glumonitor/tree/main/watch) · instalacja kreatorem z Windows |
-| **Kreator tarcz** (w budowie) | Windows | [Kod](https://github.com/karolcgm/glumonitor/tree/main/desktop/src/FaceStudio) |
+| **Glumonitor**: glucose meter and alarms | Windows | [Download](https://github.com/karolcgm/glumonitor/releases/latest) · [Code](https://github.com/karolcgm/glumonitor/tree/main/desktop) |
+| **Glumonitor**: app with widget and alarms (test version) | Android 8+ | [Code](https://github.com/karolcgm/glumonitor/tree/main/mobile) · installed with the wizard from Windows |
+| **Glumonitor**: app and watch faces (test version) | Wear OS | [Code](https://github.com/karolcgm/glumonitor/tree/main/watch) · installed with the wizard from Windows |
+| **Face Studio** (work in progress) | Windows | [Code](https://github.com/karolcgm/glumonitor/tree/main/desktop/src/FaceStudio) |
 
-Wszystkie projekty: [github.com/karolcgm](https://github.com/karolcgm).
+> ⚠️ My health apps are **not medical devices**. They are only for viewing data and do not replace the alarms of your pump or sensor.
 
-> ⚠️ Moje aplikacje zdrowotne **nie są wyrobami medycznymi**. Służą wyłącznie do podglądu danych i nie zastępują alarmów pompy ani sensora.
-
-Pomysły i zgłoszenia: [Issues w repo Glumonitor](https://github.com/karolcgm/glumonitor/issues).
+Ideas and reports: [Issues in the Glumonitor repo](https://github.com/karolcgm/glumonitor/issues).
