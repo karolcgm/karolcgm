@@ -4,14 +4,15 @@
 
 ## Projekty
 
-### 🩸 [GlucoseBar](https://github.com/karolcgm/glucosebar)
-Mały, zawsze widoczny licznik cukru dla Windows: liczba, trend, alarmy, historia i statystyki. Dane z Medtronic CareLink (Care Partner).
-**[⬇ Pobierz dla Windows](https://github.com/karolcgm/glucosebar/releases/latest/download/GlucoseBar-Desktop-win-x64.zip)** · [Kod i opis](https://github.com/karolcgm/glucosebar)
+### 🩸 [Glumonitor](https://github.com/karolcgm/glumonitor)
+Nieoficjalny zestaw do podglądu cukru i alarmów: mały, zawsze widoczny licznik dla Windows (liczba, trend, alarmy, historia i statystyki), aplikacja na Androida i tarcze na Wear OS. Dane z Medtronic CareLink (Care Partner).
+**[⬇ Pobierz](https://github.com/karolcgm/glumonitor/releases/latest)** · [Kod i opis](https://github.com/karolcgm/glumonitor)
 
 ### Wkrótce
-- 📱 GlucoseBar na Androida (widżet, alarmy)
-- ⌚ Tarcze i komponent na Wear OS
+- 📱 Glumonitor na Androida (widżet, alarmy), wersja testowa
+- ⌚ Tarcze i komponent na Wear OS, wersja testowa
+- 🎨 Kreator tarcz do zegarka (w budowie)
 
 > ⚠️ Moje aplikacje zdrowotne **nie są wyrobami medycznymi**. Służą wyłącznie do podglądu danych i nie zastępują alarmów pompy ani sensora.
 
-Pomysły i zgłoszenia: [Issues w repo GlucoseBar](https://github.com/karolcgm/glucosebar/issues).
+Pomysły i zgłoszenia: [Issues w repo Glumonitor](https://github.com/karolcgm/glumonitor/issues).
