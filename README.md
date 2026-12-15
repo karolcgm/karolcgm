@@ -2,6 +2,8 @@
 
 **Anomaly Labs**: software for people. **Simple, capable, fast.**
 
+📬 **Ideas and praise are very welcome:** [piotr.peszkoo@gmail.com](mailto:piotr.peszkoo@gmail.com) 😄
+
 ## Projects
 
 ### 🩸 [Glumonitor](https://github.com/karolcgm/glumonitor-app)
